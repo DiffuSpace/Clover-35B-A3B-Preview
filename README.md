@@ -89,11 +89,11 @@ Generation defaults are included in the checkpoint. For decoding options and con
 | --- | --- | --- |
 | [Hugging Face Transformers](#hugging-face-transformers) | Standalone Python inference and experimentation | Block diffusion denoising |
 | [SGLang](https://github.com/sgl-project/sglang/pull/46927) | Serving and evaluation | Block diffusion denoising and Self-speculative decoding |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/31306) | Local inference | Self-speculative decoding |
+| [dllm.cpp](https://github.com/DiffuSpace/dllm.cpp) | Local inference | Self-speculative decoding |
 
-### SGLang and llama.cpp
+### SGLang and dllm.cpp
 
-Our SGLang implementation supports both **Block diffusion denoising** and **Self-speculative decoding** for Clover. The llama.cpp implementation supports **Self-speculative decoding**. Backend code and setup guides will be added to this repository.
+Our SGLang implementation supports both **Block diffusion denoising** and **Self-speculative decoding** for Clover. The dllm.cpp implementation supports **Self-speculative decoding**. Backend code and setup guides will be added to this repository.
 
 > [!NOTE]
 > We recommend our official **SGLang implementation for serving and evaluation**. Small numerical differences between the Hugging Face implementation and SGLang's kernels can lead to different generated text.
